@@ -12,7 +12,7 @@ tình huống có đáp án phân tích.
 > cấu trúc, văn phong, case study, mẫu tài liệu đều nằm trong file này. Khi có mâu thuẫn giữa
 > ý tưởng riêng và README → theo README; nếu thấy README sai/thiếu thì **sửa README trước**, rồi mới viết.
 
-## 0. Cách dùng README này (dành cho AI viết sách)
+## 0. Cách dùng README này
 
 **Quy trình viết mỗi chương (bắt buộc theo thứ tự):**
 
