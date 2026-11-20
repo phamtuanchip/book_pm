@@ -254,7 +254,7 @@ Mỗi thẻ theo khung: Tên · Tổ chức cấp · Nhóm/Cấp (L0–L3) · Ai
 - **Ai nên thi:** Người có kinh nghiệm Agile
 - **Điều kiện đăng ký:** Theo điều kiện chính thức của PMI *(kiểm tra điều kiện hiện hành)*
 - **Hình thức thi:** kiểm tra số câu, thời gian, ngôn ngữ trên trang chính thức *(không nêu số liệu vì thay đổi thường xuyên)*
-- **Nội dung/Domain chính:** Agile rộng (Scrum/Kanban/Lean/XP)
+- **Nội dung/Domain chính:** 4 domain — Mindset (28%), Leadership, Product, Delivery (đề cương từ 11/2024); bao quát Scrum/Kanban/Lean/XP
 - **Hiệu lực & gia hạn:** Cần gia hạn theo chu kỳ
 - **Chi phí tương đối:** $$ *(ước lượng của tác giả; không nêu lệ phí cụ thể)*
 - **Tuần học ước lượng:** 8-12 tuần *(ước lượng của tác giả, cho người đã có kinh nghiệm phù hợp)*
@@ -606,7 +606,7 @@ Mức phủ: **Đủ** (sách đủ làm nền, cần luyện thêm), **Một ph
 
 ### H.2.1 PMP
 
-Đề cương chia thành ba mảng lớn (con người, quy trình, môi trường kinh doanh). **Cập nhật đối chiếu 09/2026:** theo các nguồn công khai, đề cương mới áp dụng từ 09/07/2026 đổi tỷ trọng khoảng People 33% · Process 41% · Business Environment 26% (bản cũ 42/50/8) và thêm chủ đề như AI, bền vững, giá trị — **cần xác minh trên tài liệu chính thức của PMI** vì trang PMI không truy cập được khi biên soạn.
+Đề cương chia thành ba mảng lớn (con người, quy trình, môi trường kinh doanh). **Cập nhật đối chiếu 09/2026:** đề cương PMP mới có hiệu lực từ 09/07/2026, bám **PMBOK Guide 8th Edition**, với tỷ trọng People 33% · Process 41% · Business Environment 26% (bản cũ 42/50/8). Nội dung bổ sung AI, bền vững và gắn kết stakeholder trong tình huống; một số nội dung (rủi ro, kiểm soát thay đổi, quản trị) chuyển sang Business Environment. Số câu và thời gian thi có nguồn chưa thống nhất — kiểm tra trên trang PMI trước khi lên lịch thi.
 
 | Domain / nội dung thi | Chương sách | Mức phủ |
 |---|---|---|
@@ -632,18 +632,18 @@ Mức phủ: **Đủ** (sách đủ làm nền, cần luyện thêm), **Một ph
 
 ### H.2.3 PMI-ACP
 
-Nhóm chủ đề Agile (mindset, giá trị, stakeholder, đội, lập kế hoạch thích nghi, xử lý vấn đề, cải tiến). **Lưu ý:** PMI đã cập nhật đề cương ACP từ 11/2024 (theo nguồn công khai, gồm 7 domain); bảng dưới ánh xạ theo **chủ đề**, không theo tên/tỷ trọng domain — đối chiếu đề cương hiện hành.
+Đề cương ACP hiện hành (áp dụng từ 08/11/2024) gồm **4 domain**: **Mindset** (28%), **Leadership**, **Product** và **Delivery**; đề cương cũ có 7 domain (giá trị, stakeholder, đội, lập kế hoạch thích nghi, xử lý vấn đề, cải tiến...). Nội dung được bổ sung phần phát triển sản phẩm, không chỉ quản lý dự án. Bảng dưới ánh xạ theo **domain mới**; đối chiếu đề cương chính thức của PMI (Agile Certified Practitioner Examination Content Outline) trước khi ôn.
 
 | Domain / nội dung thi | Chương sách | Mức phủ |
 |---|---|---|
-| Tư duy và nguyên tắc Agile | Ch03 | Một phần |
-| Giao giá trị và ưu tiên | Ch13, Ch24 | Đủ |
-| Stakeholder | Ch06, Ch36 | Đủ |
-| Hiệu suất đội và lãnh đạo phục vụ | Ch08, Ch27 | Đủ |
-| Lập kế hoạch và ước lượng thích nghi | Ch11, Ch13, Ch23 | Đủ |
-| Phát hiện và giải quyết vấn đề, rủi ro | Ch18, Ch19, Ch38 | Đủ |
-| Cải tiến liên tục (retro) | Ch28 | Đủ |
-| Kanban, XP, Lean chi tiết | Ch25 (tóm tắt) | Cần học thêm |
+| Mindset: tư duy và giá trị Agile, lean, cải tiến liên tục | Ch03, Ch28 | Đủ |
+| Mindset: stakeholder, tin tưởng, minh bạch | Ch06, Ch36 | Đủ |
+| Leadership: lãnh đạo phục vụ, xây dựng đội, xung đột | Ch08, Ch27 | Đủ |
+| Product: backlog, ưu tiên theo giá trị, mục tiêu sản phẩm | Ch13, Ch24 | Đủ |
+| Product: thử nghiệm, phản hồi người dùng | Ch24, Ch37 | Một phần |
+| Delivery: lập kế hoạch thích nghi, ước lượng, tiến độ | Ch11, Ch23, Ch34 | Đủ |
+| Delivery: rủi ro, xử lý vấn đề, phụ thuộc | Ch18, Ch19, Ch38 | Đủ |
+| Delivery: Kanban, XP, Lean chi tiết | Ch25 (tóm tắt) | Cần học thêm |
 
 ### H.2.4 PSM I
 
