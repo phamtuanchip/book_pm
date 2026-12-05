@@ -10,7 +10,7 @@
 
 ## 23.1 Scrum trong một trang
 
-**Scrum** là khung làm việc Agile dựa trên các vòng ngắn cố định (**sprint**, thường 1–4 tuần) để giao một phần sản phẩm dùng được. (Diễn đạt lại từ Scrum Guide; nguồn ở Phụ lục G.)
+**Scrum** là khung làm việc Agile dựa trên các vòng ngắn cố định (**Sprint**, dài một tháng hoặc ngắn hơn) để giao một phần sản phẩm dùng được. (Diễn đạt lại từ Scrum Guide; nguồn ở Phụ lục G.)
 
 | Thành phần | Nội dung |
 |---|---|
@@ -46,7 +46,7 @@ Scrum Guide **không có vai trò PM**. Nhưng trong Hybrid/outsource, các trá
 
 **Khi có Scrum Master riêng**, PM tôn trọng ranh giới: không "chỉ đạo" đội trong Daily. **Khi không có** (như FoodNow), công việc của vai trò Scrum Master vẫn phải có người làm; Hà, Dũng và Lan chia sẻ, nhưng Hà cần cẩn trọng để **không lấn** quyền tự tổ chức của đội và **không đồng thời** là người đánh giá đội và người điều phối nghi thức (xung đột nhẹ).
 
-PM tham dự Scrum thế nào: **Daily** dự thính (không hỏi tiến độ từng người); **Planning** nghe capacity và ràng buộc; **Review** quan sát phản hồi khách; **Retro** tham dự khi đội mời, không dẫn dắt trừ khi được yêu cầu.
+Nếu PM không thuộc Scrum Team, không mặc định có mặt ở mọi sự kiện. **Daily Scrum** là buổi 15 phút của Developers để kiểm tra tiến độ đối với Sprint Goal và chỉnh kế hoạch, không phải họp status của PM. Chia sẻ ràng buộc trước Planning hoặc khi được mời hỗ trợ; phối hợp với stakeholder tại Review. Để Scrum Team giữ Retro là chỗ nói thật về cách làm việc. [Scrum Guide, 11/2020](https://scrumguides.org/scrum-guide.html).
 
 ## 23.3 Sprint Goal
 
@@ -123,11 +123,11 @@ Không chỉ "dựng môi trường". Một Sprint 0 tốt gồm: Working Agreem
 
 ## Tình huống FoodNow
 
-Thứ Sáu 27/02/2026, cuối Sprint 1 (09–27/02, gồm tuần Tết). Đội đã **cam kết 55 story point** nhưng chỉ hoàn thành **22 (40%)**; Review chỉ demo được đăng nhập chưa hoàn chỉnh. Anh Bảo, tham dự Review, hỏi: "Sao chỉ 40%?" Hà không né tránh. Hôm sau, chị chủ trì retrospective (đội mời) với dữ liệu.
+Thứ Sáu 27/02/2026, cuối Sprint 1 (09–27/02, gồm tuần Tết). Đội đã **dự báo 55 story point như thể đó là cam kết** nhưng chỉ hoàn thành **22 (40%)**; Tại Review, đội nói thẳng luồng đăng nhập chưa đạt Definition of Done nên không tính là Increment. Anh Bảo, tham dự Review, hỏi: "Sao chỉ 40%?" Hà không né tránh. Hôm sau, chị chủ trì retrospective (đội mời) với dữ liệu.
 
 Nguyên nhân: (1) **cam kết dựa mong muốn**: 55 SP trên capacity 62 người-ngày là 0,89 SP/ngày, trong khi thực tế đạt 0,355 SP/ngày; (2) **Backend 2 mới vào** (learning curve), capacity thực thấp hơn; (3) hai người nghỉ phép sau Tết chưa được tính (5 ngày công); (4) **story quá lớn** (nhiều story 8–13 SP), không đạt DoD trong sprint; (5) **DoD mới**, QA phát hiện lỗi muộn. Hà đề xuất ba thay đổi: **tính capacity đầy đủ** (phép, chia sẻ, học việc), **dùng năng suất thực** (0,355 SP/ngày) để dự báo, **cắt story dưới 5 SP** và chọn Sprint Goal duy nhất.
 
-Sprint 2 (02–13/03): capacity 64,75 người-ngày, dự báo 23 SP; đội cam kết Sprint Goal ("khách đăng ký/đăng nhập bằng OTP và duyệt nhà hàng"), chọn 24 SP với 1 SP dư; kết quả **23 SP (96%)**. Với Sponsor, Hà giải thích: "Sprint 1 là dữ liệu, không phải thất bại; nó cho em năng suất thực để dự báo. Nếu em không nói, em sẽ vẫn tiếp tục hứa 55." Anh Bảo lo về mốc 03/10; Hà mở lịch: đường găng là thanh toán (Ch12), còn dev có float, và velocity sẽ tăng khi đội quen; chị hứa cập nhật dự báo mỗi hai sprint.
+Sprint 2 (02–13/03): capacity 64,75 người-ngày, dự báo 23 SP; đội cam kết Sprint Goal ("khách đăng ký/đăng nhập bằng OTP và duyệt nhà hàng"), chọn 24 SP với 1 SP dư; kết quả **23 SP (96%)**. Với Sponsor, Hà giải thích: "Sprint 1 là dữ liệu, không phải thất bại; nó cho em năng suất thực để dự báo. Nếu em không nói, em sẽ vẫn tiếp tục hứa 55." Anh Bảo lo về mốc 03/10; Hà mở lịch: đường găng là thanh toán (Ch12), còn dev có float, và chưa có dữ liệu để hứa velocity sẽ tăng. Hà nói: “Hiện em chưa đủ bằng chứng để giữ nguyên mức tự tin vào mốc. Dấu hiệu cần nhìn ở Sprint 3 là sandbox thanh toán chạy trọn một giao dịch. Nếu không đạt, em sẽ đưa hai lựa chọn: giảm phạm vi hoặc thống nhất lại mốc.”
 
 ## Bài tập
 
@@ -140,7 +140,7 @@ Sprint 2 (02–13/03): capacity 64,75 người-ngày, dự báo 23 SP; đội ca
 <details>
 <summary>Gợi ý đáp án</summary>
 
-**Bài 1:** Capacity: A (10−1)×1×0,7 = 6,3; B 7,0; C 10×0,5×0,7 = 3,5; D (10−2)×0,7 = 5,6; E 7,0; F 10×1×0,5 = 5,0. **Tổng = 34,4 người-ngày.** Năng suất = 30/55 = 0,545 SP/ngày → dự báo = 34,4 × 0,545 ≈ **18,8 SP**. Đề xuất cam kết Sprint Goal + ~19 SP (tối đa 20 nếu có "stretch").
+**Bài 1:** Capacity: A (10−1)×1×0,7 = 6,3; B 7,0; C 10×0,5×0,7 = 3,5; D (10−2)×0,7 = 5,6; E 7,0; F 10×1×0,5 = 5,0. **Tổng = 34,4 người-ngày.** Năng suất = 30/55 = 0,545 SP/ngày → dự báo = 34,4 × 0,545 ≈ **18,8 SP**. Cam kết hướng tới Sprint Goal và dùng khoảng 19 SP như dự báo của chính đội, không phải lời hứa với Sponsor. Đừng áp tỷ lệ này cho đội khác; nếu loại công việc hoặc nhân sự thay đổi thì đối chiếu với độ bất định mới.
 
 **Bài 3:** Không đồng ý hoặc từ chối tại chỗ; không hứa. Hỏi PO và đội: capacity, năng suất; nếu 10 story vượt dự báo thì đưa lựa chọn: giảm số story, hoán đổi, tăng capacity (nếu hợp lý), hoặc CR. Lời nói mẫu: "Em ghi nhận anh cần 10 story. Với capacity sprint này, đội dự báo khoảng 6–7 story; để làm 10 mình cần bỏ bớt hoặc dời mốc với khách. Anh cho em 1 ngày cùng chị Châu chọn." Giải thích forecast không phải hứa. Sai lầm: nói "đội sẽ cố"; hoặc ép đội nhận thêm giữa sprint.
 </details>

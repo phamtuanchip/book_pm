@@ -14,20 +14,22 @@ Khi bạn đọc tài liệu PM, mỗi nguồn dùng từ vựng hơi khác. Bi�
 | Bộ khung | Là gì | Điểm mạnh | Hạn chế | Hợp với ai |
 |---|---|---|---|---|
 | **PMBOK Guide** (PMI) | Bộ kiến thức chung về quản lý dự án; các phiên bản gần đây bổ sung cách tiếp cận theo nguyên tắc và giá trị, nhìn dự án như hệ thống tạo giá trị | Từ vựng chung toàn cầu; phủ rộng; nền của PMP | Là "bộ kiến thức", không phải phương pháp từng bước | Mọi PM |
-| **PRINCE2** | Phương pháp quản lý dự án có cấu trúc: nguyên tắc, chủ đề, quy trình, cơ chế theo giai đoạn và ngoại lệ | Rõ vai trò, kiểm soát giai đoạn; tốt cho khu vực công, châu Âu | Có thể nặng nếu áp máy móc | PM ở môi trường cần kiểm soát chặt |
+| [**PRINCE2 7**](https://www.peoplecert.org/news-and-announcements/2023/PRINCE2%207%20-%20A%20Process%20of%20Evolution) | Phương pháp có cấu trúc: nguyên tắc, thực hành, quy trình, con người và bối cảnh dự án; có cơ chế kiểm soát theo giai đoạn/ngoại lệ | Rõ vai trò, kiểm soát giai đoạn; tốt cho khu vực công, châu Âu | Có thể nặng nếu áp máy móc | PM ở môi trường cần kiểm soát chặt |
 | **Scrum Guide** | Định nghĩa Scrum: vai trò, sự kiện, artifact | Ngắn, rõ, miễn phí | Chỉ nói về Scrum, không về ngân sách/hợp đồng | Đội Agile; PM Hybrid |
 | **ISO 21500 / 21502** | Chuẩn quốc tế về hướng dẫn quản lý dự án | Được công nhận; dùng cho tuân thủ | Ít chi tiết thực hành | Tổ chức cần chuẩn hoá |
 
-Cách dùng thực tế: PMBOK cho từ vựng và phạm vi kiến thức, Scrum Guide cho phần Agile, PRINCE2 nếu khách hàng yêu cầu, ISO khi cần chuẩn hoá tổ chức. Sách này diễn đạt lại bằng lời riêng và luôn nêu nguồn ở Phụ lục G.
+Đối chiếu ngày **05/12/2026**: PMI công bố [PMBOK® Guide — Eighth Edition](https://www.pmi.org/standards/pmbok) tháng 11/2025. Đây là nguồn thực hành quản lý dự án, **không phải đề cương thi PMP**. Khi lập kế hoạch thi, dùng [PMP Exam Content Outline 2026](https://www.pmi.org/certifications/project-management-pmp/new-exam) của PMI và kiểm tra lại yêu cầu đăng ký tại thời điểm thi. Để nói về **Scrum**, dùng [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html); không coi Scrum Guide là hướng dẫn cho toàn bộ Agile.
+
+Một cách dùng: Sponsor FoodNow hỏi “Ai duyệt chi thêm, ai quyết đổi ưu tiên?”. Quyền duyệt chi nằm ở cơ chế quản trị/hợp đồng. Product Owner chịu trách nhiệm sắp xếp Product Backlog. Nếu thêm tính năng ảnh hưởng cả hai, PM mang hai quyết định đến đúng người thay vì gộp Sponsor và PO thành một vai trò.
 
 ### Bảng đối chiếu thuật ngữ
 
 | PMBOK | Agile | Cách gọi trong sách |
 |---|---|---|
 | Project Charter | Vision / Product Charter | Project Charter |
-| WBS | Epic → Feature → Story | WBS |
-| Schedule baseline | Roadmap / Release plan | Lịch & roadmap |
-| Sponsor | Product Owner (một phần) | Sponsor / PO |
+| WBS phân rã phạm vi công việc dự án | Epic/Feature/Story có thể dùng để tổ chức nhu cầu trong backlog; không phải cấu trúc Scrum bắt buộc | Hai cấu trúc phục vụ mục đích khác nhau, không ánh xạ 1–1 |
+| Schedule baseline dùng làm mốc đối chiếu | Roadmap / Release plan dùng để định hướng và dự báo | Không gọi roadmap là baseline được phê duyệt nếu chưa có quyết định |
+| Sponsor bảo trợ và quyết việc thuộc thẩm quyền quản trị | Product Owner chịu trách nhiệm về giá trị sản phẩm và Product Backlog | Hai trách nhiệm khác nhau; một người có thể kiêm nhưng phải tách quyền |
 | Issue log | Impediment list | RAID (Issue) |
 | Lessons learned | Retrospective | Retro / lessons learned |
 

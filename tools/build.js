@@ -206,11 +206,12 @@ function copyAssets() {
 }
 
 function main() {
-  fs.rmSync(DIST_DIR, { recursive: true, force: true });
+  // Cập nhật HTML tại chỗ; giữ PDF phát hành và .nojekyll trong dist/.
+  fs.mkdirSync(DIST_DIR, { recursive: true });
   copyAssets();
   flatChapters.forEach(buildChapterPage);
   buildIndex();
-  console.log(`Đã build ${flatChapters.length} chương vào ${path.relative(ROOT, DIST_DIR)}/`);
+  console.log(`Đã build ${flatChapters.length} mục vào ${path.relative(ROOT, DIST_DIR)}/`);
 }
 
 main();

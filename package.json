@@ -5,7 +5,8 @@
   "scripts": {
     "build": "node tools/build.js",
     "build:pdf": "node tools/build-pdf.js",
-    "build:all": "node tools/build.js && node tools/build-pdf.js"
+    "build:all": "node tools/build.js && node tools/build-pdf.js",
+    "test": "node tools/check.js && npm run build && node tools/check-rendered.js"
   },
   "license": "MIT",
   "dependencies": { "markdown-it": "^15.0.1" },

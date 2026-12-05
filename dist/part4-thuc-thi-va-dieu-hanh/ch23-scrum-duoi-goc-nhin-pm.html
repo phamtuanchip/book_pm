@@ -25,7 +25,7 @@
 <li>Nhận biết khi nào Scrum không phù hợp.</li>
 </ul>
 <h2>23.1 Scrum trong một trang</h2>
-<p><strong>Scrum</strong> là khung làm việc Agile dựa trên các vòng ngắn cố định (<strong>sprint</strong>, thường 1–4 tuần) để giao một phần sản phẩm dùng được. (Diễn đạt lại từ Scrum Guide; nguồn ở Phụ lục G.)</p>
+<p><strong>Scrum</strong> là khung làm việc Agile dựa trên các vòng ngắn cố định (<strong>Sprint</strong>, dài một tháng hoặc ngắn hơn) để giao một phần sản phẩm dùng được. (Diễn đạt lại từ Scrum Guide; nguồn ở Phụ lục G.)</p>
 <table>
 <thead>
 <tr>
@@ -107,7 +107,7 @@ flowchart LR
 </tbody>
 </table>
 <p><strong>Khi có Scrum Master riêng</strong>, PM tôn trọng ranh giới: không &quot;chỉ đạo&quot; đội trong Daily. <strong>Khi không có</strong> (như FoodNow), công việc của vai trò Scrum Master vẫn phải có người làm; Hà, Dũng và Lan chia sẻ, nhưng Hà cần cẩn trọng để <strong>không lấn</strong> quyền tự tổ chức của đội và <strong>không đồng thời</strong> là người đánh giá đội và người điều phối nghi thức (xung đột nhẹ).</p>
-<p>PM tham dự Scrum thế nào: <strong>Daily</strong> dự thính (không hỏi tiến độ từng người); <strong>Planning</strong> nghe capacity và ràng buộc; <strong>Review</strong> quan sát phản hồi khách; <strong>Retro</strong> tham dự khi đội mời, không dẫn dắt trừ khi được yêu cầu.</p>
+<p>Nếu PM không thuộc Scrum Team, không mặc định có mặt ở mọi sự kiện. <strong>Daily Scrum</strong> là buổi 15 phút của Developers để kiểm tra tiến độ đối với Sprint Goal và chỉnh kế hoạch, không phải họp status của PM. Chia sẻ ràng buộc trước Planning hoặc khi được mời hỗ trợ; phối hợp với stakeholder tại Review. Để Scrum Team giữ Retro là chỗ nói thật về cách làm việc. <a href="https://scrumguides.org/scrum-guide.html">Scrum Guide, 11/2020</a>.</p>
 <h2>23.3 Sprint Goal</h2>
 <p><strong>Sprint Goal</strong> là mục tiêu giá trị của sprint (xem mẫu): [Ai] có thể [làm gì] để [giá trị], chứng minh bằng [demo]. Nó giúp: đội thống nhất mục đích, cắt việc khi trễ (giữ việc phục vụ Goal), và PM giải thích tiến độ cho Sponsor bằng ngôn ngữ giá trị thay vì &quot;làm xong bao nhiêu task&quot;.</p>
 <p>📎 Mẫu đầy đủ: <code>templates/sprint-agile/sprint-goal-examples.md</code></p>
@@ -210,16 +210,16 @@ flowchart LR
 <h3>Sprint 0 nên gồm gì</h3>
 <p>Không chỉ &quot;dựng môi trường&quot;. Một Sprint 0 tốt gồm: Working Agreement và DoD/DoR; môi trường và CI cơ bản; kiến trúc mức khái niệm và spike rủi ro; backlog ban đầu ≥ 2 sprint Ready; kế hoạch release và chiến lược nhánh/tag; danh sách phụ thuộc bên ngoài. Độ dài 2–4 tuần tuỳ mức sẵn sàng của đội (FoodNow cần 4 tuần).</p>
 <h2>Tình huống FoodNow</h2>
-<p>Thứ Sáu 27/02/2026, cuối Sprint 1 (09–27/02, gồm tuần Tết). Đội đã <strong>cam kết 55 story point</strong> nhưng chỉ hoàn thành <strong>22 (40%)</strong>; Review chỉ demo được đăng nhập chưa hoàn chỉnh. Anh Bảo, tham dự Review, hỏi: &quot;Sao chỉ 40%?&quot; Hà không né tránh. Hôm sau, chị chủ trì retrospective (đội mời) với dữ liệu.</p>
+<p>Thứ Sáu 27/02/2026, cuối Sprint 1 (09–27/02, gồm tuần Tết). Đội đã <strong>dự báo 55 story point như thể đó là cam kết</strong> nhưng chỉ hoàn thành <strong>22 (40%)</strong>; Tại Review, đội nói thẳng luồng đăng nhập chưa đạt Definition of Done nên không tính là Increment. Anh Bảo, tham dự Review, hỏi: &quot;Sao chỉ 40%?&quot; Hà không né tránh. Hôm sau, chị chủ trì retrospective (đội mời) với dữ liệu.</p>
 <p>Nguyên nhân: (1) <strong>cam kết dựa mong muốn</strong>: 55 SP trên capacity 62 người-ngày là 0,89 SP/ngày, trong khi thực tế đạt 0,355 SP/ngày; (2) <strong>Backend 2 mới vào</strong> (learning curve), capacity thực thấp hơn; (3) hai người nghỉ phép sau Tết chưa được tính (5 ngày công); (4) <strong>story quá lớn</strong> (nhiều story 8–13 SP), không đạt DoD trong sprint; (5) <strong>DoD mới</strong>, QA phát hiện lỗi muộn. Hà đề xuất ba thay đổi: <strong>tính capacity đầy đủ</strong> (phép, chia sẻ, học việc), <strong>dùng năng suất thực</strong> (0,355 SP/ngày) để dự báo, <strong>cắt story dưới 5 SP</strong> và chọn Sprint Goal duy nhất.</p>
-<p>Sprint 2 (02–13/03): capacity 64,75 người-ngày, dự báo 23 SP; đội cam kết Sprint Goal (&quot;khách đăng ký/đăng nhập bằng OTP và duyệt nhà hàng&quot;), chọn 24 SP với 1 SP dư; kết quả <strong>23 SP (96%)</strong>. Với Sponsor, Hà giải thích: &quot;Sprint 1 là dữ liệu, không phải thất bại; nó cho em năng suất thực để dự báo. Nếu em không nói, em sẽ vẫn tiếp tục hứa 55.&quot; Anh Bảo lo về mốc 03/10; Hà mở lịch: đường găng là thanh toán (Ch12), còn dev có float, và velocity sẽ tăng khi đội quen; chị hứa cập nhật dự báo mỗi hai sprint.</p>
+<p>Sprint 2 (02–13/03): capacity 64,75 người-ngày, dự báo 23 SP; đội cam kết Sprint Goal (&quot;khách đăng ký/đăng nhập bằng OTP và duyệt nhà hàng&quot;), chọn 24 SP với 1 SP dư; kết quả <strong>23 SP (96%)</strong>. Với Sponsor, Hà giải thích: &quot;Sprint 1 là dữ liệu, không phải thất bại; nó cho em năng suất thực để dự báo. Nếu em không nói, em sẽ vẫn tiếp tục hứa 55.&quot; Anh Bảo lo về mốc 03/10; Hà mở lịch: đường găng là thanh toán (Ch12), còn dev có float, và chưa có dữ liệu để hứa velocity sẽ tăng. Hà nói: “Hiện em chưa đủ bằng chứng để giữ nguyên mức tự tin vào mốc. Dấu hiệu cần nhìn ở Sprint 3 là sandbox thanh toán chạy trọn một giao dịch. Nếu không đạt, em sẽ đưa hai lựa chọn: giảm phạm vi hoặc thống nhất lại mốc.”</p>
 <h2>Bài tập</h2>
 <p><strong>Bài 1 (làm ra sản phẩm) — Capacity.</strong> Đội 6 người, sprint 10 ngày: A 100% (nghỉ 1 ngày), B 100%, C 50%, D 100% (nghỉ 2 ngày), E 100%, F 100% (mới vào, focus 0,5). Focus factor 0,7 cho người khác. Tính capacity. Sprint trước xong 30 SP với 55 người-ngày. Dự báo sprint mới và đề xuất mức cam kết.</p>
 <p><strong>Bài 2 (làm ra sản phẩm).</strong> Viết 3 Sprint Goal cho dự án của bạn theo công thức, và một phản mẫu được sửa lại.</p>
 <p><strong>Bài 3 (tình huống ngắn).</strong> Sponsor xem Sprint Review và nói: &quot;Sprint sau đội phải làm 10 story nữa, tôi đã hứa với khách.&quot; Bạn đứng ở vị trí PM. Bạn làm gì?</p>
 <details>
 <summary>Gợi ý đáp án</summary>
-<p><strong>Bài 1:</strong> Capacity: A (10−1)×1×0,7 = 6,3; B 7,0; C 10×0,5×0,7 = 3,5; D (10−2)×0,7 = 5,6; E 7,0; F 10×1×0,5 = 5,0. <strong>Tổng = 34,4 người-ngày.</strong> Năng suất = 30/55 = 0,545 SP/ngày → dự báo = 34,4 × 0,545 ≈ <strong>18,8 SP</strong>. Đề xuất cam kết Sprint Goal + ~19 SP (tối đa 20 nếu có &quot;stretch&quot;).</p>
+<p><strong>Bài 1:</strong> Capacity: A (10−1)×1×0,7 = 6,3; B 7,0; C 10×0,5×0,7 = 3,5; D (10−2)×0,7 = 5,6; E 7,0; F 10×1×0,5 = 5,0. <strong>Tổng = 34,4 người-ngày.</strong> Năng suất = 30/55 = 0,545 SP/ngày → dự báo = 34,4 × 0,545 ≈ <strong>18,8 SP</strong>. Cam kết hướng tới Sprint Goal và dùng khoảng 19 SP như dự báo của chính đội, không phải lời hứa với Sponsor. Đừng áp tỷ lệ này cho đội khác; nếu loại công việc hoặc nhân sự thay đổi thì đối chiếu với độ bất định mới.</p>
 <p><strong>Bài 3:</strong> Không đồng ý hoặc từ chối tại chỗ; không hứa. Hỏi PO và đội: capacity, năng suất; nếu 10 story vượt dự báo thì đưa lựa chọn: giảm số story, hoán đổi, tăng capacity (nếu hợp lý), hoặc CR. Lời nói mẫu: &quot;Em ghi nhận anh cần 10 story. Với capacity sprint này, đội dự báo khoảng 6–7 story; để làm 10 mình cần bỏ bớt hoặc dời mốc với khách. Anh cho em 1 ngày cùng chị Châu chọn.&quot; Giải thích forecast không phải hứa. Sai lầm: nói &quot;đội sẽ cố&quot;; hoặc ép đội nhận thêm giữa sprint.</p>
 </details>
 <h2>Sai lầm thường gặp</h2>

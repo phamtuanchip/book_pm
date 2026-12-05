@@ -6,9 +6,10 @@ Chỉ liệt kê nguồn có thật và ổn định. Sách này **diễn đạt
 
 | Nguồn | Tổ chức | Dùng ở chương |
 |---|---|---|
-| *A Guide to the Project Management Body of Knowledge (PMBOK Guide)* | Project Management Institute (PMI) | Ch01–Ch04, Ch10–Ch22, Ch34 |
+| [PMBOK Guide — Eighth Edition](https://www.pmi.org/standards/pmbok) (11/2025) | Project Management Institute (PMI) | Ch01–Ch04, Ch10–Ch22, Ch34 |
+| [PMP Exam Content Outline 2026](https://www.pmi.org/certifications/project-management-pmp/new-exam) | PMI | Ch04, Phụ lục H; đề cương thi riêng, không đồng nhất với PMBOK |
 | *Agile Practice Guide* | PMI và Agile Alliance | Ch03, Ch23–Ch26 |
-| *The Scrum Guide* (scrumguides.org) | Ken Schwaber, Jeff Sutherland | Ch23, Ch24 |
+| [The Scrum Guide](https://scrumguides.org/download.html), bản 11/2020 | Ken Schwaber, Jeff Sutherland | Ch23, Ch24 |
 | *The Kanban Guide for Scrum Teams* | Scrum.org | Ch25 |
 | *Manifesto for Agile Software Development* (agilemanifesto.org) | Kent Beck và cộng sự | Ch03 |
 | *Managing Successful Projects with PRINCE2* | PeopleCert (AXELOS) | Ch03, Ch04 |
